@@ -25,5 +25,4 @@ socials:
 A software developer based in Tokyo, Japan.\
 Studied information engineering at a technical college. Then graduated from [IAMAS](https://www.iamas.ac.jp/en/ "Institute of Advanced Media Arts and Sciences (Master of Arts)") (MA in Media Creation).
 
-Having passion for building web apps while focusing on users' desires and needs.\
-Loving my wife and visiting oversea countries.
+As an engineer who handles multiple layers, I am specializing for designing and operating safely and continuously each systems' boundary line like between databases and server, server and client apps.

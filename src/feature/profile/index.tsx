@@ -55,9 +55,7 @@ export const ProfileSection: FC = () => {
         </P>
 
         <P className={clsx("text-left", "sm:text-justify")}>
-          Having passion for building web apps while focusing on users' desires
-          and needs. <br />
-          Loving my wife and visiting oversea countries.
+          As an engineer who handles multiple layers, I am specializing for designing and operating safely and continuously each systems' boundary line like between databases and server, server and client apps.
         </P>
         <div
           className={clsx(

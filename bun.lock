@@ -19,7 +19,7 @@
       },
       "devDependencies": {
         "@biomejs/biome": "2.6.4",
-        "@next/bundle-analyzer": "16.4.6",
+        "@next/bundle-analyzer": "16.5.3",
         "@tailwindcss/postcss": "4.3.5",
         "@types/node": "26.6.12",
         "@types/react": "19.3.4",
@@ -128,7 +128,7 @@
 
     "@jridgewell/trace-mapping": ["@jridgewell/trace-mapping@0.3.31", "", { "dependencies": { "@jridgewell/resolve-uri": "^3.1.0", "@jridgewell/sourcemap-codec": "^1.4.14" } }, "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw=="],
 
-    "@next/bundle-analyzer": ["@next/bundle-analyzer@16.4.6", "", { "dependencies": { "webpack-bundle-analyzer": "4.10.1" } }, "sha512-Evp2ETZoDcqpg5LZPeJNG51o1Bc5vH+LPSP+BmSkdjeykMCh1fMB/shs3bJVbTOxYp7wC3Ed3HLo0jgX1BdxNA=="],
+    "@next/bundle-analyzer": ["@next/bundle-analyzer@16.5.3", "", { "dependencies": { "webpack-bundle-analyzer": "4.10.1" } }, "sha512-ZgP1/apDjEfZoKrQeilguLQNtguzSqk9JnOhm5DBHF5ZEaR1LoKu6dQE8CWfUwHTiBHW/ThmUGNGiA5NCnTibQ=="],
 
     "@next/env": ["@next/env@16.4.6", "", {}, "sha512-SunBjJ6t+oBtecS3dTjdVuMhUogP5wD/vrGL5EVuQYM1iS4O5ilL51HkiJ3sPjMzRHiCChvr4dbaSJbR7F3lxA=="],
 

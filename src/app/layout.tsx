@@ -29,7 +29,7 @@ function RootLayout({ children }: Props) {
         <link
           rel="icon"
           type="image/png"
-          sizes="152x152"
+          sizes="512x512"
           href={`${SITE_DOMAIN}/static/favicon-512x512.png`}
         />
         <link
@@ -37,6 +37,13 @@ function RootLayout({ children }: Props) {
           sizes="180x180"
           href={`${SITE_DOMAIN}/static/apple-touch-icon.png`}
         />
+        <link
+          rel="alternate"
+          type="text/markdown"
+          href={`${SITE_DOMAIN}/llms.txt`}
+          title="LLM-friendly Markdown representation"
+        />
+        <link rel="llms-txt" href={`${SITE_DOMAIN}/llms.txt`} />
       </head>
       <body>
         <DefaultLayout>{children}</DefaultLayout>
